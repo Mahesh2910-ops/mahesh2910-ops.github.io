@@ -25,5 +25,27 @@
   </a>
 </p>
 </main><footer class="foot"><div class="wrap footrow"><div><b style="letter-spacing:2px">Mahesh Purimi</b><br><small>US IT Recruiter · Clevanoo LLC</small></div><small>© 2026 Mahesh Purimi · Professional Portfolio</small><a href="#home"><small>Back to top ↑</small></a></div></footer>
-<script>document.getElementById('contactForm').addEventListener('submit',function(e){e.preventDefault();const n=document.getElementById('name').value,em=document.getElementById('email').value,m=document.getElementById('message').value;const body=encodeURIComponent('Name: '+n+'\\nEmail: '+em+'\\n\\n'+m);document.getElementById('status').textContent='Your email draft is ready. Add your preferred contact email to activate direct delivery.';window.location.href='mailto:?subject='+encodeURIComponent('Portfolio inquiry for Mahesh Purimi')+'&body='+body;});</script>
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  const n = document.getElementById('name').value;
+  const em = document.getElementById('email').value;
+  const m = document.getElementById('message').value;
+
+  const body = encodeURIComponent(
+    'Name: ' + n + '\n' +
+    'Email: ' + em + '\n\n' +
+    m
+  );
+
+  document.getElementById('status').textContent =
+    'Your email draft is ready. Please review and send it.';
+
+  window.location.href =
+    'mailto:mahesh.k@clevanoollc.com?subject=' +
+    encodeURIComponent('Portfolio inquiry for Mahesh Purimi') +
+    '&body=' + body;
+});
+</script>
 </body></html>
